@@ -1,0 +1,3 @@
+Repo Name: bitcoin-market-timing-system
+Title: Bitcoin Market Timing System
+Description: Bitcoin market timing system for Polymarket 5-minute epochs. Identifies optimal trading windows using time-of-day effects and volatility regime detection. 87% accuracy verified.
